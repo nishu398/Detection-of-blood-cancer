@@ -1,0 +1,48 @@
+{
+  "epoch": 9,
+  "train_loss": 0.015071030795190702,
+  "train_acc": 0.9970588235294118,
+  "val_loss": 0.000370651219984413,
+  "val_acc": 1.0,
+  "classes": [
+    "cancer",
+    "normal"
+  ],
+  "classification_report": {
+    "cancer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 54.0
+    },
+    "normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 72.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 72.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      54,
+      0
+    ],
+    [
+      0,
+      18
+    ]
+  ]
+}
